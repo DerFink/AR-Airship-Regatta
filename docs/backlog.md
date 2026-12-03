@@ -1,3 +1,4 @@
+<!-- 2026-12-03 18:50 – Idee: Starrluftschiffe (Gerippe mit wählbarer Zahl Längsträger, Hüllenkräfte nach Hoerner, Füllungsgrad der Gaszellen) -->
 <!-- 2026-12-03 18:45 – Idee: Wiese mit freier Ortswahl und echtem Wetter (aktuell oder Archiv); Reiter „Historie“ für die nächste Version -->
 <!-- 2026-11-22 00:25 – Aerarium: Idee Mehrspieler-Event (bis 20+ Luftschiffe in Echtzeit), Datenrate und Server notiert -->
 <!-- 2026-11-17 23:10 – Servos: Datenblatt EMAX ES9251 II, Stellkraft-Grenze als Prüfpunkt -->
@@ -72,6 +73,27 @@ mit g++ und Ersatzbibliotheken übersetzt und gegen den Simulator gerechnet.
   der Halle) umsetzen.
 - Offen: Böenmodell (gemessene Böen als Zufallsstöße oder Turbulenzspektrum),
   Wertung in der Bestenliste bei Wind (eigene Liste oder gar nicht).
+
+### Idee: Starrluftschiffe als Modelle (notiert 03.12.2026)
+- **Aussehen:** Hülle mit Gerippe wie ein Zeppelin: Ringspanten und Längsträger,
+  dazwischen leicht eingefallene Hüllenfelder. Die Zahl der Längsträger ist im
+  Baukasten einstellbar (der Querschnitt wird damit zum Vieleck).
+- **Aerodynamik:** Auftrieb bzw. Querkraft der Hülle hängt nach Hoerner von der
+  Zahl der Längsträger ab (Vieleck-Querschnitt statt Kreis: anderer
+  Querstrom-Beiwert, Ablösung an den Kanten). Werte aus Hoerner (Fluid-Dynamic
+  Drag / Fluid-Dynamic Lift) heraussuchen und als Tabelle über der Eckenzahl
+  hinterlegen; dazu Widerstand der Hülle.
+- **Füllungsgrad:** Die Gaszellen müssen nicht prall sein (z. B. 60 %). Der
+  Auftrieb ergibt sich aus dem Gasvolumen, die Außenform bleibt. Zu klären:
+  - Luft im Gerippe um die Zellen bewegt sich mit dem Schiff (zählt zur Masse,
+    nicht zur mitbewegten Außenluft).
+  - Lage des Auftriebszentrums: Das Gas sammelt sich oben in jeder Zelle; beim
+    Nicken wandert es innerhalb der Zellen (Einfluss auf Trimmung und Stabilität).
+  - Anzahl und Lage der Gaszellen (Zellen zwischen den Hauptspanten).
+- **Masse:** Gerippe (Spanten, Längsträger, Verspannung) als eigener Massenposten
+  statt Folie × Fläche.
+- Offen: Bauweise des Modells (echtes Gerippe aus Kohlefaser/Balsa oder nur
+  optisch), Entwurf des Baukastens als Bild vor der Umsetzung.
 
 ---
 
