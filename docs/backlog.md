@@ -1,3 +1,4 @@
+<!-- 2026-12-03 19:00 – Idee: Hüllenmaterial Ripstop (textile Struktur) -->
 <!-- 2026-12-03 18:55 – Starrluftschiffe: Gerippe echt aus Kohlefaser -->
 <!-- 2026-12-03 18:50 – Idee: Starrluftschiffe (Gerippe mit wählbarer Zahl Längsträger, Hüllenkräfte nach Hoerner, Füllungsgrad der Gaszellen) -->
 <!-- 2026-12-03 18:45 – Idee: Wiese mit freier Ortswahl und echtem Wetter (aktuell oder Archiv); Reiter „Historie“ für die nächste Version -->
@@ -97,6 +98,13 @@ mit g++ und Ersatzbibliotheken übersetzt und gegen den Simulator gerechnet.
   Längsträger tragen also Masse und Steifigkeit (Massenposten je Spant und
   Längsträger, z. B. über Länge × Metergewicht des Kohlefaserstabs).
 - Offen: Entwurf des Baukastens als Bild vor der Umsetzung.
+
+### Idee: Hüllenmaterial „Ripstop“ (notiert 03.12.2026)
+- Zu den bisherigen Hüllenmaterialien (Silberfolie, weiß matt, Goldfolie, eigene
+  Farbe) kommt eine textile Ripstop-Oberfläche: feines Gewebe mit dem typischen
+  Karomuster der verstärkten Fäden, matt, in wählbarer Farbe.
+- Offen: nur Aussehen oder auch eigenes Flächengewicht (Ripstop ist meist
+  schwerer als Folie); Entwurf als Bild vor der Umsetzung.
 
 ---
 
