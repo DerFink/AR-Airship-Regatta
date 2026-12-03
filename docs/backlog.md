@@ -1,3 +1,4 @@
+<!-- 2026-12-03 18:45 – Idee: Wiese mit freier Ortswahl und echtem Wetter (aktuell oder Archiv); Reiter „Historie“ für die nächste Version -->
 <!-- 2026-11-22 00:25 – Aerarium: Idee Mehrspieler-Event (bis 20+ Luftschiffe in Echtzeit), Datenrate und Server notiert -->
 <!-- 2026-11-17 23:10 – Servos: Datenblatt EMAX ES9251 II, Stellkraft-Grenze als Prüfpunkt -->
 <!-- 2026-11-17 23:05 – Erstversion: Backlog (notiert, noch nicht freigegeben) – Realismus-Punkte aus der Prüfung vom 17.11., Location „Aerarium“, Restpunkte der offenen Liste -->
@@ -49,6 +50,28 @@ mit g++ und Ersatzbibliotheken übersetzt und gegen den Simulator gerechnet.
   Tarifs prüfen.
 - Vorher festlegen: nur gemeinsam fliegen oder auch Rennen; Berührungen ja/nein;
   Raumcode für das Event; Anzeige von Namen nur mit Einwilligung (Datenschutz).
+
+### Reiter „Historie“ unter „Über den Simulator“ (Wunsch vom 24.11.2026)
+- Soll mit der nächsten Version kommen.
+- Noch offen: Versionsgeschichte der App, Geschichte des Projekts oder beides;
+  Umfang (je Version ein Satz, neueste oben); Sprache (8 Sprachen oder Englisch);
+  Position (Vorschlag: vor „Lizenz“). Entwurf als Bild vor der Umsetzung.
+
+### Idee: Wiese mit freier Ortswahl und echtem Wetter (notiert 03.12.2026)
+- Auf der Wiese den Ort frei wählen (Karte, Suche oder GPS) und das Wetter dazu:
+  aktuelles Wetter, Wetter aus dem Archiv (vergangener Tag und Uhrzeit) oder
+  ruhige Luft wie heute.
+- Vorlage: Wettermodell des Gasballon-Simulators (Repository Bo-Twins, Ordner
+  `spiel`), Daten von Open-Meteo. Für die Wiese reichen bodennahe Werte: Wind in
+  10 m und 100 m Höhe mit Richtung, Böen, Temperatur, Luftdruck. Daraus Windprofil
+  über der Höhe und Luftdichte.
+- Voraussetzung in der Physik: Wind fehlt bisher ganz (Physik-Dokument,
+  Abschnitt 10). Die Kirchhoff-Terme müssen mit der Geschwindigkeit gegenüber der
+  Luft rechnen, die Bahn mit der gegenüber dem Boden; Böen brauchen zusätzlich die
+  Kraft aus der beschleunigten Luft. Gemeinsam mit Realismus-Punkt D (Zugluft in
+  der Halle) umsetzen.
+- Offen: Böenmodell (gemessene Böen als Zufallsstöße oder Turbulenzspektrum),
+  Wertung in der Bestenliste bei Wind (eigene Liste oder gar nicht).
 
 ---
 
