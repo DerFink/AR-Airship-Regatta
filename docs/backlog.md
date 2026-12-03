@@ -1,3 +1,4 @@
+<!-- 2026-12-03 18:55 – Starrluftschiffe: Gerippe echt aus Kohlefaser -->
 <!-- 2026-12-03 18:50 – Idee: Starrluftschiffe (Gerippe mit wählbarer Zahl Längsträger, Hüllenkräfte nach Hoerner, Füllungsgrad der Gaszellen) -->
 <!-- 2026-12-03 18:45 – Idee: Wiese mit freier Ortswahl und echtem Wetter (aktuell oder Archiv); Reiter „Historie“ für die nächste Version -->
 <!-- 2026-11-22 00:25 – Aerarium: Idee Mehrspieler-Event (bis 20+ Luftschiffe in Echtzeit), Datenrate und Server notiert -->
@@ -92,8 +93,10 @@ mit g++ und Ersatzbibliotheken übersetzt und gegen den Simulator gerechnet.
   - Anzahl und Lage der Gaszellen (Zellen zwischen den Hauptspanten).
 - **Masse:** Gerippe (Spanten, Längsträger, Verspannung) als eigener Massenposten
   statt Folie × Fläche.
-- Offen: Bauweise des Modells (echtes Gerippe aus Kohlefaser/Balsa oder nur
-  optisch), Entwurf des Baukastens als Bild vor der Umsetzung.
+- Bauweise (Antwort 03.12.2026): **echtes Gerippe aus Kohlefaser**. Spanten und
+  Längsträger tragen also Masse und Steifigkeit (Massenposten je Spant und
+  Längsträger, z. B. über Länge × Metergewicht des Kohlefaserstabs).
+- Offen: Entwurf des Baukastens als Bild vor der Umsetzung.
 
 ---
 
